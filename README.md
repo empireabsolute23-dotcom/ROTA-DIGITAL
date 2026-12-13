@@ -6,41 +6,66 @@
   <strong>Descubra novas possibilidades de ganhar dinheiro pela internet e comece sua jornada no universo digital.</strong>
 </p>
 
+<p align="center">
+  💻 CONHECIMENTO | 📈 ESTRATÉGIA | 🚀 OPORTUNIDADE
+</p>
+
 ---
 
-## 💻 Sobre o projeto
+## 🖤💛 SOBRE O PROJETO
 
 O **Do Zero ao Digital**, desenvolvido por **Brayan Bitencourt**, é um e-book criado para quem deseja conhecer o mercado digital e descobrir diferentes maneiras de construir oportunidades de renda pela internet.
 
-Nosso objetivo é apresentar conhecimentos, estratégias e ferramentas de forma simples, prática e acessível.
+Nosso propósito é apresentar conhecimentos, estratégias e ferramentas de maneira simples, prática e acessível, ajudando iniciantes a dar os primeiros passos no universo digital.
 
-## 📚 O que você encontrará?
+## 📚 O QUE VOCÊ VAI ENCONTRAR?
 
 - 💰 10 maneiras de ganhar dinheiro online.
 - 📱 Redes sociais e vendas digitais.
 - 📢 Estratégias de marketing e divulgação.
-- 🛠️ Ferramentas para começar.
+- 🛠️ Ferramentas para começar no digital.
 - 📊 Organização financeira e precificação.
-- 🛡️ Cuidados contra golpes digitais.
+- 🛡️ Como identificar golpes e evitar armadilhas.
 - 🚀 Plano de ação de 30 dias.
 
-## 🎯 Para quem é?
+## 🎯 PARA QUEM É ESTE E-BOOK?
 
-Para iniciantes, empreendedores e pessoas que desejam explorar oportunidades no mercado digital.
+Este material foi desenvolvido para:
 
-## 🛒 Conheça o e-book
+- Pessoas que desejam começar do zero.
+- Iniciantes no empreendedorismo digital.
+- Pessoas interessadas em vendas pela internet.
+- Quem deseja conhecer novas oportunidades online.
+- Empreendedores que buscam ampliar seus conhecimentos.
 
-Acesse nosso site oficial e descubra todos os detalhes do material.
+## 🛒 ADQUIRA SEU E-BOOK
 
-**Preço de lançamento: R$ 19,90**
+**DO ZERO AO DIGITAL**
 
-## 📲 Entre em contato
+💰 Preço de lançamento: **R$ 19,90**
 
-Instagram: [@rotadigital.br](https://www.instagram.com/rotadigital.br/)
+Conheça o conteúdo e dê o primeiro passo para sua jornada digital!
+
+## 📲 CONHEÇA A ROTA DIGITAL
+
+Acompanhe nossas novidades, conteúdos e oportunidades nas redes sociais.
+
+📸 Instagram oficial:
+
+[@oficialrotadigital](https://www.instagram.com/oficialrotadigital/)
+
+## 🌐 NOSSA MISSÃO
+
+Acreditamos que o conhecimento pode abrir portas e criar novas oportunidades.
+
+Queremos incentivar pessoas a aprender, desenvolver habilidades e explorar o potencial do universo digital.
 
 ---
 
 <p align="center">
-  <strong>DO ZERO AO DIGITAL</strong><br>
-  Seu próximo capítulo começa agora. 🚀
+  <strong>ROTA DIGITAL 🚀</strong>
+  <br><br>
+  Transformando conhecimento em oportunidades.
+  <br>
+  <strong>Seu próximo capítulo começa agora!</strong>
 </p>
