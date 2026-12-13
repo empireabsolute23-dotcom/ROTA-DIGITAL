@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conheça Do Zero ao Digital, um guia prático com 10 maneiras de ganhar dinheiro pela internet.">
+  <title>Do Zero ao Digital | Brayan Bitencourt</title>
+  <style>
+    :root{--bg:#090909;--panel:#151515;--gold:#d6ad55;--gold2:#f2d58d;--white:#f7f4ed;--muted:#b9b3a7}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1100px,92%);margin:auto}
+    header{padding:22px 0;border-bottom:1px solid #29251d}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:800;letter-spacing:2px;color:var(--gold2);font-size:14px}
+    .nav a:last-child{color:var(--muted);font-size:14px}
+    .hero{padding:76px 0 66px;background:radial-gradient(ellipse at 78% 35%,#3b2b12 0,transparent 42%)}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+    .eyebrow{color:var(--gold2);text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:700}
+    h1{font-size:clamp(42px,6vw,68px);line-height:1.02;margin:16px 0 20px;letter-spacing:-2px}
+    h1 span{color:var(--gold)}
+    .lead{font-size:18px;color:var(--muted);max-width:590px}
+    .actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:7px;font-weight:800;transition:.2s}
+    .btn:hover{transform:translateY(-2px)}
+    .primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#17120a}
+    .secondary{border:1px solid #74603a;color:var(--gold2)}
+    .book-wrap{display:flex;justify-content:center;align-items:center}
+    .book{width:min(300px,80%);aspect-ratio:3/4;background:linear-gradient(145deg,#242018,#080808 70%);border:1px solid #a98743;box-shadow:18px 20px 45px #000;display:flex;flex-direction:column;justify-content:space-between;padding:28px 22px;text-align:center;position:relative}
+    .book:before{content:"";position:absolute;inset:9px;border:1px solid #80632f;pointer-events:none}
+    .book small{color:var(--gold2);letter-spacing:3px;font-size:10px}
+    .book strong{font-size:34px;line-height:1.05;letter-spacing:-1px}
+    .book strong span{color:var(--gold)}
+    .book em{font-style:normal;color:var(--muted);font-size:11px;letter-spacing:2px}
+    section{padding:68px 0}
+    .section-title{text-align:center;font-size:34px;margin:0 0 12px}
+    .section-sub{text-align:center;color:var(--muted);max-width:650px;margin:0 auto 36px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:var(--panel);border:1px solid #2b2924;border-radius:12px;padding:23px}
+    .card .num{color:var(--gold);font-size:13px;font-weight:800;letter-spacing:2px}
+    .card h3{margin:9px 0 7px;font-size:18px}
+    .card p{color:var(--muted);font-size:14px;margin:0}
+    .offer{background:linear-gradient(135deg,#211a0e,#111);border:1px solid #6b532a;border-radius:16px;padding:36px;text-align:center;max-width:760px;margin:auto}
+    .price{font-size:48px;color:var(--gold2);font-weight:900;margin:10px 0}
+    .offer p{color:var(--muted)}
+    .note{font-size:12px;color:#928b7e;margin-top:15px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+    .about-box{background:#111;border-left:3px solid var(--gold);padding:25px;border-radius:0 10px 10px 0;color:var(--muted)}
+    footer{border-top:1px solid #29251d;padding:26px 0;color:#8f887c;font-size:13px}
+    .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{padding:54px 0}.hero-grid,.about{grid-template-columns:1fr}.book-wrap{margin-top:12px}.cards{grid-template-columns:1fr}.section-title{font-size:29px}.offer{padding:26px 18px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">BRAYAN BITENCOURT</div>
+      <a href="#conteudo">Conheça o e-book ↓</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Seu primeiro passo no digital</div>
+          <h1>DO ZERO <span>AO DIGITAL</span></h1>
+          <p class="lead">Descubra caminhos, ferramentas e estratégias para começar a explorar oportunidades de renda pela internet — mesmo que você esteja começando do absoluto zero.</p>
+          <div class="actions">
+            <a class="btn primary" id="buyTop" href="#comprar">QUERO MEU E-BOOK</a>
+            <a class="btn secondary" id="instaTop" href="#contato" target="_blank" rel="noopener">FALAR PELO INSTAGRAM</a>
+          </div>
+        </div>
+        <div class="book-wrap">
+          <div class="book" aria-label="Capa ilustrativa do e-book Do Zero ao Digital">
+            <small>GUIA PRÁTICO</small>
+            <strong>DO ZERO<br><span>AO DIGITAL</span></strong>
+            <em>APRENDA • APLIQUE • EVOLUA</em>
+            <small>BRAYAN BITENCOURT</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="conteudo">
+      <div class="wrap">
+        <h2 class="section-title">O que você vai encontrar</h2>
+        <p class="section-sub">Um material introdutório, direto e acessível para ajudar você a entender possibilidades e dar os primeiros passos no universo digital.</p>
+        <div class="cards">
+          <article class="card"><div class="num">01 / OPORTUNIDADES</div><h3>10 maneiras de ganhar dinheiro online</h3><p>Conheça diferentes modelos de trabalho e negócios que podem ser explorados pela internet.</p></article>
+          <article class="card"><div class="num">02 / DIVULGAÇÃO</div><h3>Marketing e redes sociais</h3><p>Veja ideias para divulgar produtos, serviços e conteúdos e alcançar possíveis clientes.</p></article>
+          <article class="card"><div class="num">03 / VENDAS</div><h3>Como estruturar sua oferta</h3><p>Entenda noções de apresentação, preço, lucro e organização financeira.</p></article>
+          <article class="card"><div class="num">04 / FERRAMENTAS</div><h3>Recursos para começar</h3><p>Conheça ferramentas úteis para organizar tarefas e colocar suas ideias em prática.</p></article>
+          <article class="card"><div class="num">05 / SEGURANÇA</div><h3>Cuidados contra golpes</h3><p>Aprenda a reconhecer sinais de alerta e tenha mais cautela ao buscar oportunidades.</p></article>
+          <article class="card"><div class="num">06 / PLANEJAMENTO</div><h3>Plano de ação de 30 dias</h3><p>Use um roteiro inicial para transformar aprendizado em passos concretos.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="comprar">
+      <div class="wrap">
+        <div class="offer">
+          <div class="eyebrow">Condição de lançamento</div>
+          <h2 class="section-title">Comece sua jornada hoje</h2>
+          <div class="price">R$ 19,90</div>
+          <p>Adquira o e-book <strong>Do Zero ao Digital</strong> e tenha acesso ao conteúdo completo em PDF.</p>
+          <a class="btn primary" id="buyMain" href="#comprar">COMPRAR AGORA</a>
+          <div class="note">Material educativo. Os resultados dependem de dedicação, planejamento, execução e das condições de cada pessoa. Não há promessa de ganhos.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="wrap about">
+        <div>
+          <div class="eyebrow">Fale comigo</div>
+          <h2 class="section-title" style="text-align:left">Ficou com alguma dúvida?</h2>
+          <p class="lead">Entre em contato pelo Instagram para conversar sobre o e-book ou tirar suas dúvidas antes da compra.</p>
+          <a class="btn secondary" id="instaMain" href="#" target="_blank" rel="noopener">CONVERSAR NO INSTAGRAM</a>
+        </div>
+        <div class="about-box">“A internet oferece oportunidades, mas é o conhecimento colocado em prática que pode abrir novos caminhos.”<br><br><strong style="color:var(--gold2)">— Brayan Bitencourt</strong></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot"><span>© <span id="year"></span> Brayan Bitencourt. Todos os direitos reservados.</span><span>Do Zero ao Digital</span></div>
+  </footer>
+
+  <script>
+    /*
+      PERSONALIZE ESTES DOIS LINKS ANTES DE PUBLICAR:
+      1) PURCHASE_URL: cole o link do checkout/pagamento do seu e-book.
+      2) INSTAGRAM_URL: cole o link completo do seu perfil do Instagram.
+    */
+    const PURCHASE_URL = "";
+    const INSTAGRAM_URL = "";
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    ["buyTop","buyMain"].forEach(id => {
+      const el = document.getElementById(id);
+      if (PURCHASE_URL) el.href = PURCHASE_URL;
+      else el.addEventListener("click", e => {
+        e.preventDefault();
+        alert("O link de compra ainda precisa ser configurado no arquivo index.html.");
+      });
+    });
+    ["instaTop","instaMain"].forEach(id => {
+      const el = document.getElementById(id);
+      if (INSTAGRAM_URL) el.href = INSTAGRAM_URL;
+      else {
+        el.href = "#contato";
+        el.addEventListener("click", e => {
+          e.preventDefault();
+          alert("O link do Instagram ainda precisa ser configurado no arquivo index.html.");
+        });
+      }
+    });
+  </script>
+</body>
+</html>
